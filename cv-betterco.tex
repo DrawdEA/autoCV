@@ -1,0 +1,126 @@
+% Better Co internship-tailored resume based on autoCV by Jitin Nair
+% Focus: startup operations, project coordination, market-facing execution, and data workflows.
+
+\documentclass[a4paper,9pt]{article}
+
+\usepackage{url}
+\usepackage{parskip}
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[top=0.52in,bottom=0.43in,left=0.43in,right=0.43in]{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage[unicode, draft=false]{hyperref}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+\titleformat{\section}{\normalsize\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+\setlist[itemize]{nosep, leftmargin=1em, itemsep=0.5pt, label=\textbullet}
+\setlength{\parskip}{0.5pt}
+\pagestyle{empty}
+
+\newenvironment{role}[4]
+    {
+    \begin{tabularx}{\linewidth}{@{}L r@{}}
+    \textbf{#1} & \textit{#4} \\[-1pt]
+    \textit{#3} & #2 \\[-2pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    \par\vspace{2pt}
+    }
+
+\newenvironment{projectentry}[2]
+    {
+    \needspace{5\baselineskip}
+    \begin{tabularx}{\linewidth}{@{}L r@{}}
+    \textbf{#1} & \textit{#2} \\[-2pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    \par\vspace{2pt}
+    }
+
+\begin{document}
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\huge{\textbf{Edward Joshua M. Diesta}} \\[2pt]
+Quezon City, Philippines \ $|$
+\href{tel:+639693145003}{+63 969 314 5003} \ $|$
+\href{mailto:edwardjoshua.diesta@gmail.com}{edwardjoshua.diesta@gmail.com} \\
+\href{https://edwarddiesta.com}{edwarddiesta.com} \ $|$
+\href{https://github.com/DrawdEA}{github.com/DrawdEA} \\
+\end{tabularx}
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}L r@{}}
+\textbf{Ateneo de Manila University} & Quezon City, Philippines \\
+\textit{Bachelor of Science in Computer Science} & \textit{Expected May 2028} \\
+\multicolumn{2}{@{}L@{}}{QPI: 3.81 / 4.00 \ $|$ Magna Cum Laude Standing} \\
+\multicolumn{2}{@{}L@{}}{Coursework: Data Analysis, Software Engineering, Operating Systems, Algorithms, AI} \\
+\multicolumn{2}{@{}L@{}}{Scholarships: Ateneo Freshman Merit Scholar (top 60/10,000+); DOST-SEI Merit Scholar}
+\end{tabularx}
+
+\section{Professional Experience}
+\begin{role}{Bytespace Labs}{Remote, San Francisco, CA}{Product Engineer, Full-time}{May 2026 -- Present}
+\item Shipped 21 Bot0 Desktop engineering changes across product surfaces, translating evolving requirements into user-facing improvements.
+\item Coordinated reliability and release-readiness work across Windows parity, permissions, packaging, automation surfaces, and local development workflows.
+\item Diagnosed performance and usability issues across diff rendering, workspace output, session switching, Markdown export, and responsive interfaces.
+\end{role}
+\begin{role}{Sip \& Scale}{Quezon City, Philippines}{Software Engineer, Part-time}{Feb 2026 -- Present}
+\item Built and maintained the startup's public-facing website with Next.js, supporting its go-to-market presence.
+\end{role}
+
+\section{Leadership \& Organization Experience}
+\begin{role}{Ateneo Management Information Systems Association}{Quezon City, Philippines}{Associate Vice President for IT Skills and Development}{Jul 2025 -- May 2026}
+\item Led web-development training for 20+ student developers and coordinated internal initiatives and external client projects.
+\item Supported registration and voting operations for 550+ members across 15+ events, reducing check-in time by 75\% through dashboards, exports, and data validation.
+\item Organized student delivery work around stakeholder needs, project implementation, and reliable operational workflows.
+\end{role}
+\begin{role}{Ateneo Resident Students Association}{Quezon City, Philippines}{Deputy for Administration}{Jul 2025 -- Present}
+\item Designed Excel-based masterfiles and hosted system workshops to streamline FlowerFest 2025 operations and improve data accuracy.
+\end{role}
+\begin{role}{Computer Society of the Ateneo}{Quezon City, Philippines}{Marketing Core Team}{Sep 2024 -- May 2025}
+\item Supported promotional execution for Blue Hacks 2025 and Company Mixer 2025 through sponsor outreach emails, follow-ups, and partnership decks, contributing to a team effort that secured two event sponsors.
+\end{role}
+
+\section{Selected Projects}
+\begin{projectentry}{MISA Registration \& Voting System}{Aug 2025 -- Mar 2026}
+\item Built a registration and voting platform for 550+ members, replacing scattered sheets with centralized records, attendance tracking, exports, admin dashboards, and validation workflows.
+\item Improved operations across 15+ events by reducing check-in time by 75\% and supporting cleaner member-data workflows.
+\end{projectentry}
+\begin{projectentry}{Crystal - AI Institutional Memory Platform}{Apr 2026}
+\item Built a searchable knowledge platform that organized Slack and Google Drive information into a knowledge graph and natural-language query interface, turning unstructured organizational data into usable insights.
+\end{projectentry}
+
+\section{Hackathons \& Awards}
+\begin{itemize}
+\item \textbf{eGovPH Hackathon 2026}: One of 10 Winners; built eSalba, an offline-first emergency-continuity and triage system.
+\item \textbf{OpenAI Build Week Manila 2026}: 3rd Place; built Yardshtick, a camera-first resale listing and storefront application.
+\item \textbf{Salbar}: Top 5 of 200+ teams, Naga City's 1st Mayoral Hackathon; built an offline-first emergency protocol with AI-assisted triage.
+\item \textbf{Hakot}: 1st Runner Up, Ship or Be Shipped; built an AI agricultural logistics platform for return-trip load matching.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\textbf{Data \& Operations} & Excel, Google Sheets, formulas, pivot tables, dashboards, Apps Script, data cleaning, charts, reporting, internal trackers, project coordination \\
+\textbf{Communication} & English, Tagalog, stakeholder coordination, sponsor outreach, presentation decks, web-development training \\
+\textbf{Product \& Technical} & Python, SQL/PostgreSQL, TypeScript, JavaScript, Next.js, React, Node.js, Git, GitHub, OpenAI Codex
+\end{tabularx}
+
+\end{document}

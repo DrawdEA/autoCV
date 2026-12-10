@@ -1,0 +1,125 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+% ByteDance-tailored resume based on autoCV by Jitin Nair
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+\documentclass[a4paper,9pt]{article}
+
+\usepackage{url}
+\usepackage{parskip}
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[margin=0.45in]{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage[unicode, draft=false]{hyperref}
+
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+\titleformat{\section}{\normalsize\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{4pt}{3pt}
+\setlist[itemize]{nosep, leftmargin=1em, itemsep=1pt, label=\textbullet}
+\setlength{\parskip}{1pt}
+\pagestyle{empty}
+
+\newenvironment{role}[4]
+    {
+    \begin{tabularx}{\linewidth}{@{}L r@{}}
+    \textbf{#1} & \textit{#4} \\[-1pt]
+    \textit{#3} & #2 \\[-2pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    \par\vspace{3pt}
+    }
+
+\newenvironment{projectentry}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}L r@{}}
+    \textbf{#1} & #2 \\[-2pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    \par\vspace{3pt}
+    }
+
+\begin{document}
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\huge{\textbf{Edward Joshua M. Diesta}} \\[3pt]
+Quezon City, Philippines \ $|$ \
+\href{tel:+639693145003}{+63 969 314 5003} \ $|$ \
+\href{mailto:edwardjoshua.diesta@gmail.com}{edwardjoshua.diesta@gmail.com} \ $|$ \
+\href{https://edwarddiesta.com}{edwarddiesta.com} \ $|$ \
+\href{https://github.com/DrawdEA}{github.com/DrawdEA}
+\end{tabularx}
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}L r@{}}
+\textbf{Ateneo de Manila University} & Expected May 2028 \\
+\textit{BS Computer Science} \ $|$ \ QPI: 3.81/4.00 \ $|$ \ Magna Cum Laude standing & \\
+\multicolumn{2}{@{}L@{}}{Scholarships: Ateneo Freshman Merit Scholar (top 60/10,000+); DOST-SEI Merit Scholar}
+\end{tabularx}
+
+\section{Experience}
+\begin{role}{Bytespace Labs}{Remote, San Francisco, CA}{Product Engineer, Full-time}{May 2026 -- Present}
+\item Shipped 21 Bot0 Desktop engineering changes across product surfaces, including artifact editing, integrations, performance, and responsive UX.
+\item Translated product and reliability needs into shipped improvements across desktop usability, export generation, session switching, and workspace-output flows.
+\item Diagnosed and improved quality issues affecting large-diff rendering, Markdown export, and cross-platform desktop behavior.
+\end{role}
+\begin{role}{SOFI AI Tech Solution Inc.}{Quezon City, Philippines}{AI Developer Intern}{Dec 2025 -- Feb 2026}
+\item Built an internal QA interface for reviewing and evaluating AI chat outputs, helping the team assess result quality and iterate faster.
+\item Supported LLM and retrieval evaluation workflows through frontend tooling for internal review, comparison, and quality-check processes.
+\end{role}
+\begin{role}{Sip \& Scale}{Quezon City, Philippines}{Software Engineer, Part-time}{Feb 2026 -- Present}
+\item Developed and maintained the startup's public-facing website with Next.js, supporting its go-to-market presence.
+\end{role}
+\begin{role}{Ateneo Management Information Systems Association}{Quezon City, Philippines}{AVP for IT Skills and Development}{Jul 2025 -- May 2026}
+\item Led web-development training for 20+ student developers, including hands-on workshops that turned programming concepts into usable projects.
+\item Coordinated internal engineering initiatives and external client projects, aligning student developers with stakeholder needs and delivery goals.
+\item Supported registration and voting operations for 550+ members across 15+ events, reducing check-in time by 75\% through admin dashboards, exports, and data validation.
+\end{role}
+\begin{role}{Computer Society of the Ateneo}{Quezon City, Philippines}{Marketing Core Team}{Sep 2024 -- May 2025}
+\item Supported marketing and promotional execution for Blue Hacks 2025 and Company Mixer 2025, contributing to two secured sponsors through sponsor communications, pitch-deck work, and partnership coordination.
+\end{role}
+
+\section{Projects}
+\begin{projectentry}{MISA Registration \& Voting System}{Aug 2025 -- Mar 2026}
+\item Built a registration and voting platform for 550+ members, replacing scattered sheets with centralized member records, attendance tracking, exports, and admin dashboards.
+\item Improved event operations across 15+ events by reducing check-in time by 75\% and supporting voting eligibility tracking through cleaner member data workflows.
+\item Collaborated with a team using Next.js, React, Node.js, and PostgreSQL to support reliable event operations and data validation.
+\end{projectentry}
+\begin{projectentry}{Crystal}{Apr 2026}
+\item Built an AI-powered institutional memory platform that ingested Slack and Google Drive communications into Neo4j and pgvector, turning organizational information into a searchable knowledge graph and natural-language query interface.
+\end{projectentry}
+
+\section{Hackathons and Awards}
+\begin{itemize}
+\item \textbf{Hakot}: 1st Runner Up, Ship or Be Shipped; built an AI agricultural logistics platform for return-trip load matching.
+\item \textbf{Salbar}: Top 5 of 200+ teams, Naga City's 1st Mayoral Hackathon; built an offline-first emergency protocol with AI-assisted triage.
+\item \textbf{Fortress}: Top 10, IM Summit IT Business Case Competition; proposed a FIDO2-based risk observation and security scoring system.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{Data/Ops} & Excel formulas, Google Sheets, Apps Script, internal trackers, data cleaning, dashboards, reporting, admin exports, QA workflows, SQL/PostgreSQL, Python \\
+\textbf{Product/Tech} & Next.js, React, TypeScript, JavaScript, Node.js, Supabase, Neo4j, pgvector, LLMs, RAG, Git, GitHub \\
+\textbf{Communication} & English, Tagalog, training, stakeholder coordination, sponsor communications, pitch decks \\
+\textbf{Certifications} & Machine Learning Specialization, DeepLearning.AI/Stanford \ $|$ \ CS50, Harvard/edX \\
+\end{tabularx}
+
+\end{document}

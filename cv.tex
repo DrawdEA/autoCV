@@ -15,6 +15,7 @@
 \usepackage{titlesec}
 \usepackage{multicol}
 \usepackage{multirow}
+\usepackage{needspace}
 \usepackage[unicode, draft=false]{hyperref}
 
 \newcolumntype{C}{>{\centering\arraybackslash}X}
@@ -23,7 +24,7 @@
 \hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
 
 \titleformat{\section}{\normalsize\scshape\raggedright}{}{0em}{}[\titlerule]
-\titlespacing{\section}{0pt}{4pt}{3pt}
+\titlespacing{\section}{0pt}{5pt}{3pt}
 \setlist[itemize]{nosep, leftmargin=1em, itemsep=1pt, label=\textbullet}
 \setlength{\parskip}{1pt}
 \pagestyle{empty}
@@ -45,8 +46,9 @@
 
 \newenvironment{projectentry}[2]
     {
+    \needspace{6\baselineskip}
     \begin{tabularx}{\linewidth}{@{}L r@{}}
-    \textbf{#1} & #2 \\[-2pt]
+    \textbf{#1} & \textit{#2} \\[-2pt]
     \end{tabularx}
     \begin{minipage}[t]{\linewidth}
     \begin{itemize}
@@ -61,64 +63,131 @@
 
 \begin{tabularx}{\linewidth}{@{} C @{}}
 \huge{\textbf{Edward Joshua M. Diesta}} \\[3pt]
-Quezon City, Philippines \ $|$ \
-\href{tel:+639693145003}{+63 969 314 5003} \ $|$ \
-\href{mailto:edwardjoshua.diesta@gmail.com}{edwardjoshua.diesta@gmail.com} \ $|$ \
-\href{https://edwarddiesta.com}{edwarddiesta.com} \ $|$ \
-\href{https://github.com/DrawdEA}{github.com/DrawdEA}
+Quezon City, Philippines \ $|$
+\href{tel:+639693145003}{+63 969 314 5003} \ $|$
+\href{mailto:edwardjoshua.diesta@gmail.com}{edwardjoshua.diesta@gmail.com} \ $|$
+\href{https://edwarddiesta.com}{edwarddiesta.com} \ $|$
+\href{https://github.com/DrawdEA}{github.com/DrawdEA} \\
 \end{tabularx}
 
 \section{Education}
 \begin{tabularx}{\linewidth}{@{}L r@{}}
-\textbf{Ateneo de Manila University} & Expected May 2028 \\
-\textit{BS Computer Science} \ $|$ \ QPI: 3.81/4.00 \ $|$ \ Magna Cum Laude standing & \\
+\textbf{Ateneo de Manila University} & Quezon City, Philippines \\
+\textit{Bachelor of Science in Computer Science} & \textit{Expected May 2028} \\
+\multicolumn{2}{@{}L@{}}{QPI: 3.81 / 4.00 \ $|$ Magna Cum Laude Standing} \\
+\multicolumn{2}{@{}L@{}}{Coursework: Data Analysis, Software Engineering, Operating Systems, Algorithms, AI} \\
 \multicolumn{2}{@{}L@{}}{Scholarships: Ateneo Freshman Merit Scholar (top 60/10,000+); DOST-SEI Merit Scholar}
 \end{tabularx}
 
-\section{Experience}
-\begin{role}{Bytespace Labs}{Remote, San Francisco, CA}{Product Engineer, Full-time}{May 2026 -- Present}
+\section{Professional Experience}
+\begin{role}{Bytespace Labs}{Remote, San Francisco, CA}{Product Engineer, Full-time}{May 2026 - Present}
 \item Shipped 21 Bot0 Desktop engineering changes across Electron UX, cross-platform reliability, artifact editing, integrations, and performance.
-\item Led Windows parity work across automation surfaces, hardware-backed signing, permissions, local dev parity, packaging, and release readiness.
-\item Built reusable artifact quick-edit infrastructure for reports, slides, and carousel previews, persisting edits into artifact state for preview/export generation.
-\item Fixed desktop performance and usability issues in large diff rendering, workspace output expansion, session switching, Markdown export, and responsive UI surfaces.
+\item Led Windows parity work across automation surfaces, hardware-backed signing, permissions, local development parity, packaging, and release readiness.
+\item Built reusable artifact quick-edit infrastructure for reports, slides, and carousel previews, persisting edits into artifact state for preview and export generation.
+\item Diagnosed and fixed performance and usability issues in large diff rendering, workspace-output expansion, session switching, Markdown export, and responsive UI.
 \end{role}
-\begin{role}{SOFI AI Tech Solution Inc.}{Quezon City, Philippines}{AI Developer Intern}{Dec 2025 -- Feb 2026}
-\item Built an internal QA interface for reviewing and evaluating AI chat outputs, helping the team iterate faster on model behavior.
-\item Developed frontend tooling with Vue.js and worked across LLM and retrieval-augmented generation pipelines.
+\begin{role}{Sip \& Scale}{Quezon City, Philippines}{Software Engineer, Part-time}{Feb 2026 - Present}
+\item Developed and maintained the startup's public-facing website using Next.js, supporting its go-to-market presence.
 \end{role}
-\begin{role}{Sip \& Scale}{Quezon City, Philippines}{Software Engineer, Part-time}{Feb 2026 -- Present}
-\item Developed and maintained the startup's public-facing website with Next.js, supporting the team's go-to-market presence.
+\begin{role}{Sofi AI Tech Solution Inc.}{Quezon City, Philippines}{AI Developer Intern}{Dec 2025 - Feb 2026}
+\item Built an internal QA interface for reviewing and evaluating AI chat outputs, helping the team assess results and iterate faster on model behavior.
+\item Developed frontend tooling using Vue.js and worked across large language model and retrieval-augmented generation pipelines.
 \end{role}
-\begin{role}{Ateneo Management Information Systems Association}{Quezon City, Philippines}{AVP for IT Skills and Development}{Jul 2025 -- May 2026}
-\item Headed internal engineering initiatives and web development training for 20+ student developers.
-\item Oversaw external client projects to give members hands-on experience building production-style web applications.
+
+\section{Leadership \& Organization Experience}
+\begin{role}{Ateneo Management Information Systems Association}{Quezon City, Philippines}{Associate Vice President for IT Skills and Development}{Jul 2025 - May 2026}
+\item Led internal engineering initiatives and the MISA Registration and Voting System, supporting 550+ members across 15+ events while reducing check-in time by 75\%.
+\item Coordinated internal initiatives and external client projects, giving student developers experience working on production-style web systems.
+\item Led a four-part web-development training program for 20+ student developers, covering modern frontend development and project implementation.
+\end{role}
+\begin{role}{Ateneo Resident Students Association}{Quezon City, Philippines}{Deputy for Administration}{Jul 2025 - Present}
+\item Designed Excel-based masterfiles and hosted system workshops to streamline FlowerFest 2025 operations.
+\item Conducted internal training on Excel and system management to improve data accuracy and operational efficiency.
+\end{role}
+\begin{role}{Computer Society of the Ateneo}{Quezon City, Philippines}{Marketing Core Team}{Sep 2024 - May 2025}
+\item Supported marketing and promotional execution for Blue Hacks 2025 and Company Mixer 2025 through sponsor outreach, follow-up emails, and partnership decks.
+\item Contributed to the team effort that secured two event sponsors.
 \end{role}
 
 \section{Projects}
-\begin{projectentry}{Crystal}{Apr 2026}
-\item Built an AI-powered institutional memory platform with a knowledge graph dashboard and natural language query interface, ingesting Slack and Google Drive communications into Neo4j and pgvector with an async pipeline and real-time Slack bot.
+\begin{projectentry}{Colorfall - Real-Time Multiplayer Browser Game \href{https://playcolorfall.com}{\small playcolorfall.com}}{Jul 2026 - Present}
+\item Designed, built, and launched a real-time browser party game to 68 players, featuring public and private rooms, bot mode, chat, leaderboards, streaks, cosmetics, and mobile controls.
+\item Built authoritative per-room multiplayer coordination using Cloudflare Durable Objects, WebSockets, and Convex for matchmaking, presence, room state, reconnection, and final match summaries.
+\item Added account sessions, inventory, cosmetics, purchase flows, PostHog analytics, and automated coverage with Vitest and Playwright.
 \end{projectentry}
-\begin{projectentry}{Project Agila: Multi-Tenant Digital Document Approval System}{Aug 2025 -- Present}
-\item Developed a multi-tenant approval and review system with configurable workflows, role-based access control, drag-and-drop form building, auditor views, real-time messaging, and notifications using Next.js, React, TypeScript, and Supabase.
+\begin{projectentry}{Serein - Native macOS Notch Application (In Progress) \href{https://tryserein.app}{\small tryserein.app}}{Jul 2026 - Present}
+\item Built a native macOS application that places responsive Spotify controls, focus tools, and everyday controls around the MacBook notch.
+\item Implemented Swift application architecture, direct-download distribution, licensing infrastructure, packaging, signing, notarization, and release workflows.
+\item Improved performance through readout isolation, reducing mean Focus CPU usage from 2.2\% to 0.55\% and p95 usage from 2.8\% to 1.0\%.
 \end{projectentry}
-\begin{projectentry}{MISA Registration \& Voting System}{Aug 2025 -- Mar 2026}
-\item Collaborated with a team to build a registration and voting platform for 525 MISA members, reducing check-in time by 75\% across 15+ events using Next.js, React, Node.js, and PostgreSQL.
+\begin{projectentry}{Crystal - AI Institutional Memory Platform}{Apr 2026}
+\item Built an AI-powered institutional memory platform with a knowledge graph dashboard and natural-language query interface for Slack and Google Drive data.
+\item Extracted decisions and entities with LLMs into a dual-database architecture using Neo4j and pgvector, supported by an asynchronous ingestion pipeline and real-time Slack bot integration.
 \end{projectentry}
-\begin{projectentry}{LoClock}{Jan 2026 -- Present}
-\item Built a React Native/Expo commute alarm app that triggers alerts based on GPS proximity instead of time, with background location tracking, push notifications, EAS builds, and OTA updates.
+\begin{projectentry}{MISA Registration \& Voting System}{Aug 2025 - Mar 2026}
+\item Collaborated on a registration and voting platform supporting 550+ MISA members across 15+ events.
+\item Built administrative dashboards, data exports, and validation workflows using Next.js, React, Node.js, and PostgreSQL.
+\item Reduced event check-in time by 75\% by replacing manual registration workflows with live attendance tracking and structured member data.
+\end{projectentry}
+\begin{projectentry}{Project Agila - Multi-Tenant Document Approval System}{Aug 2025 - Present}
+\item Developed a multi-tenant digital document approval and review system with configurable workflows, role-based access control, and real-time notifications.
+\item Implemented a drag-and-drop form builder, multi-stage approval chains, auditor compliance views, and real-time messaging using Next.js, React, TypeScript, and Supabase.
+\end{projectentry}
+\begin{projectentry}{LoClock - GPS-Based Commute Alarm App (To Be Released)}{Jan 2026 - Present}
+\item Built a React Native and Expo mobile app that triggers commute alerts based on GPS proximity rather than fixed times, helping commuters avoid missed stops.
+\item Implemented background location tracking, push notifications, EAS builds, and over-the-air update workflows.
+\end{projectentry}
+\begin{projectentry}{Pulse - AI Content Intelligence Dashboard}{Apr 2026}
+\item Built a real-time dashboard that scores high-opportunity X/Twitter posts using engagement, recency, and author-signal features.
+\item Developed a Python FastAPI sidecar that collected and ranked 60+ posts per refresh across three niche searches.
+\item Integrated Claude and GPT-4o-mini to generate technical, opinion-based, and question-based reply suggestions.
+\end{projectentry}
+\begin{projectentry}{Ateneo ARSA Website}{Sep 2025}
+\item Worked in a two-person team to build an online platform serving 1,000+ dormers.
+\item Implemented a redirect system, online store, and CMS-powered news dashboard using Next.js, React, Node.js, and Strapi.
+\end{projectentry}
+\begin{projectentry}{Real-Time Vision Agent}{Mar 2026}
+\item Built a real-time multimodal agent that interpreted live camera input and generated contextual responses using vision-language model APIs.
 \end{projectentry}
 
-\section{Hackathons and Awards}
-\begin{itemize}
-\item \textbf{Hakot}: 1st Runner Up, Ship or Be Shipped; built an AI agricultural logistics platform for return-trip load matching.
-\item \textbf{Salbar}: Top 5 of 200+ teams, Naga City's 1st Mayoral Hackathon; built an offline-first emergency protocol with AI-assisted triage.
-\item \textbf{Fortress}: Top 10, IM Summit IT Business Case Competition; proposed a FIDO2-based risk observation and security scoring system.
-\end{itemize}
+\section{Hackathons \& Awards}
+\begin{projectentry}{eGovPH Hackathon 2026 - One of 10 Winners}{2026}
+\item Built eSalba, an offline-first emergency-continuity and triage system designed to keep emergency reports moving between citizens, dispatchers, and responders when internet connectivity is unavailable.
+\item Designed structured SMS fallback, LGU dispatch workflows, responder status tracking, and human-reviewed emergency prioritization.
+\end{projectentry}
+\begin{projectentry}{OpenAI Build Week Manila - 3rd Place}{2026}
+\item Built Yardshtick, a camera-first resale application that turns one photo of clutter into editable listings, suggested prices, and a shareable storefront.
+\end{projectentry}
+\begin{projectentry}{StartUp QC - Finalist, Ongoing}{2026}
+\item Developed Crystal, a business intelligence and institutional-memory layer for medium-sized companies.
+\end{projectentry}
+\begin{projectentry}{Salbar - Naga City's 1st Mayoral Hackathon - Top 5 Finalist out of 200+ Teams}{2025}
+\item Built an offline-first emergency health protocol for scenarios where internet, power, and smart-city systems fail, using AI-assisted triage.
+\end{projectentry}
+\begin{projectentry}{Hakot - Ship or Be Shipped - 1st Runner Up}{2025}
+\item Built an AI agricultural logistics platform that matches return-trip truck capacity with agricultural cargo.
+\item Developed a cashless driver workflow using QRPH and PayRex to reduce cash handling and remittance delays.
+\end{projectentry}
+\begin{projectentry}{Fortress - IM Summit IT Business Case Competition - Top 10}{2025}
+\item Proposed a FIDO2-based risk observation, evaluation, and security-scoring system.
+\end{projectentry}
 
-\section{Skills}
+\section{Technical Skills}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-\textbf{Tech} & Next.js, React, TypeScript, JavaScript, Electron, React Native/Expo, Node.js, Python, PostgreSQL, Supabase, Prisma, Convex, Neo4j, pgvector, Git, GitHub, LLMs, RAG, Claude Code, Codex, C \\
-\textbf{Lang/Certs} & English, Tagalog \ $|$ \ Machine Learning Specialization, DeepLearning.AI/Stanford \ $|$ \ CS50, Harvard/edX \\
+\textbf{Languages} & TypeScript, JavaScript, Python, Swift, Dart, C, SQL \\
+\textbf{Web \& Product} & React, Next.js, Vue.js, Node.js, HTML, CSS, Tailwind CSS, Framer Motion, Electron \\
+\textbf{Mobile \& Apple} & Swift, SwiftUI, React Native, Expo, Flutter, Dart, iOS development, macOS development, background location, push notifications, app packaging, signing, notarization, over-the-air updates \\
+\textbf{Backend \& Data} & PostgreSQL, SQLite, Supabase, Convex, Prisma, Neo4j, pgvector, REST APIs, WebSockets \\
+\textbf{AI \& Systems} & LLM evaluation, Retrieval-Augmented Generation, vision LLMs, AI agents, Cloudflare Workers, Cloudflare Durable Objects \\
+\textbf{Data \& Operations} & Excel, Google Sheets, formulas, pivot tables, dashboards, Apps Script, data cleaning, charts, reporting \\
+\textbf{Tools} & Git, GitHub, Vercel, Wrangler, Xcode, Claude Code, OpenAI Codex \\
+\textbf{Languages} & English, Tagalog
+\end{tabularx}
+
+\section{Certifications}
+\begin{tabularx}{\linewidth}{@{}L r@{}}
+Machine Learning Specialization - DeepLearning.AI / Stanford & \textit{Nov 2024} \\
+CS50's Introduction to Computer Science - Harvard / edX & \textit{Aug 2024}
 \end{tabularx}
 
 \end{document}
